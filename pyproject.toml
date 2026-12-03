@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-intelligence"
+version = "0.1.0"
+description = "AI-Powered Stock Market Intelligence Platform for quantitative analytics, ML forecasting, and grounded research."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "duckdb>=1.1,<1.4",
+    "fastapi>=0.115,<1.0",
+    "matplotlib>=3.9,<4.0",
+    "numpy>=1.26,<2.3",
+    "pandas>=2.2,<2.4",
+    "pyarrow>=15.0,<20.0",
+    "pydantic>=2.7,<3.0",
+    "python-dotenv>=1.0,<2.0",
+    "scikit-learn>=1.5,<1.8",
+    "scipy>=1.13,<2.0",
+    "statsmodels>=0.14,<1.0",
+    "uvicorn>=0.30,<1.0",
+    "yfinance>=0.2.50,<2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.27,<1.0",
+    "pytest>=8.0,<9.0",
+    "pytest-cov>=5.0,<7.0",
+    "ruff>=0.6,<1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra"
+
+[tool.coverage.run]
+source = ["market_intelligence"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests", "scripts", "apps"]
+exclude = [
+    ".venv",
+    "legacy",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

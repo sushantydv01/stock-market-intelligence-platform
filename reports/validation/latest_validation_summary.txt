@@ -1,0 +1,7 @@
+Pipeline Run: 20261203T151140Z (incremental, status=success)
+Generated At: 2026-12-03T15:11:40.303844+00:00 | Source: yfinance
+Totals: raw=15, curated=7539, invalid=0, corporate_actions=121
+------------------------------------------------------------------------------
+AAPL   | success | rows=2513  | invalid=0   | dups=0  | corp_actions=41  | 2016-12-05..2026-12-03
+MSFT   | success | rows=2513  | invalid=0   | dups=0  | corp_actions=40  | 2016-12-05..2026-12-03
+SPY    | success | rows=2513  | invalid=0   | dups=0  | corp_actions=40  | 2016-12-05..2026-12-03

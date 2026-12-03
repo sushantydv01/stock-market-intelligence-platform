@@ -1,0 +1,16 @@
+ticker,test_name,lag,observations,statistic,p_value,null_hypothesis,reject_at_5pct,note
+AAPL,jarque_bera,,2512,4806.382506338916,0.0,"Returns follow a normal distribution (skew=0, excess kurtosis=0)",True,Large N often rejects normality for mild fat tails.
+AAPL,augmented_dickey_fuller,8.0,2503,-16.575847300919218,1.8527168679668427e-29,Series has a unit root (non-stationary),True,Tests linear unit root; does not rule out volatility clustering.
+AAPL,ljung_box,5.0,2512,14.057016725758164,0.015251265994916757,No autocorrelation up to lag 5,True,Statistical significance does not imply tradable predictability.
+AAPL,ljung_box,10.0,2512,65.00091642369192,4.0516576986131933e-10,No autocorrelation up to lag 10,True,Statistical significance does not imply tradable predictability.
+AAPL,ljung_box,20.0,2512,83.19700124986116,1.1179112705323569e-09,No autocorrelation up to lag 20,True,Statistical significance does not imply tradable predictability.
+MSFT,jarque_bera,,2512,8185.436284076702,0.0,"Returns follow a normal distribution (skew=0, excess kurtosis=0)",True,Large N often rejects normality for mild fat tails.
+MSFT,augmented_dickey_fuller,8.0,2503,-16.905920647249303,1.0193009424006979e-29,Series has a unit root (non-stationary),True,Tests linear unit root; does not rule out volatility clustering.
+MSFT,ljung_box,5.0,2512,43.065362955964986,3.58405444797479e-08,No autocorrelation up to lag 5,True,Statistical significance does not imply tradable predictability.
+MSFT,ljung_box,10.0,2512,109.12727414420952,8.000714183526937e-19,No autocorrelation up to lag 10,True,Statistical significance does not imply tradable predictability.
+MSFT,ljung_box,20.0,2512,128.52888480550413,7.354926042134009e-18,No autocorrelation up to lag 20,True,Statistical significance does not imply tradable predictability.
+SPY,jarque_bera,,2512,21486.965082498475,0.0,"Returns follow a normal distribution (skew=0, excess kurtosis=0)",True,Large N often rejects normality for mild fat tails.
+SPY,augmented_dickey_fuller,8.0,2503,-16.333736051733947,3.043057703578955e-29,Series has a unit root (non-stationary),True,Tests linear unit root; does not rule out volatility clustering.
+SPY,ljung_box,5.0,2512,72.57571805202193,2.9799855107726376e-14,No autocorrelation up to lag 5,True,Statistical significance does not imply tradable predictability.
+SPY,ljung_box,10.0,2512,204.53570414065248,1.826135371375403e-38,No autocorrelation up to lag 10,True,Statistical significance does not imply tradable predictability.
+SPY,ljung_box,20.0,2512,247.91652233949054,3.0045016522953253e-41,No autocorrelation up to lag 20,True,Statistical significance does not imply tradable predictability.
